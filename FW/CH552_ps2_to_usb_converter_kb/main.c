@@ -110,7 +110,8 @@ int main()
 	kb_status_prev = PS2H_KB_STAT_NO_ERROR;
 	
 	hid_kb_init();
-	kb_indicators_prev = hid_kb_indicators;
+	kb_indicators_prev = 0;
+	hid_kb_indicators = 0;
 	timer_start(TIMER_0);
 	
 	rcc_reload_wdog(0x00);
