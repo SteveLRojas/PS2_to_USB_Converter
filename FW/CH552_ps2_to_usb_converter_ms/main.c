@@ -10,13 +10,13 @@
 #include "CH552_GPIO.h"
 #include "CH552_TIMER.h"
 #include "CH552_PS2H_MOUSE.h"
-#include "usb_hid_mouse.h"
+#include "CH552_USB_HID_MS.h"
 
 //Pins:
 // LED0 = P11
-// KBDAT = P16
+// MSDAT = P16
 // LED2 = P17
-// KBCLK = P32
+// MSCLK = P32
 // LED1 = P33
 // UDP = P36
 // UDM = P37

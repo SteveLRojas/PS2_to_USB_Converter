@@ -10,7 +10,7 @@
 #include "CH552_GPIO.h"
 #include "CH552_TIMER.h"
 #include "CH552_PS2H_KB.h"
-#include "usb_hid_keyboard.h"
+#include "CH552_USB_HID_KB.h"
 
 //Pins:
 // LED0 = P11
